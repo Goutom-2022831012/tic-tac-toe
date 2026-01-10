@@ -9,6 +9,8 @@ body {
 }
 
 .container {
+    /* margin-top: 50px; */
+    margin-top: 40px;
     height: 70vh;
     display: flex;
     justify-content: center;
@@ -29,7 +31,7 @@ body {
     box-shadow: 0 0 1rem rgba(0, 0, 0, 0.4);
     font-size: 2rem; 
     color: #333333;
-    background-color: #95B8D1;
+    background-color: #95d1a5;
     display: flex;
     justify-content: center;
     align-items: center;
